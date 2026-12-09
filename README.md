@@ -4,7 +4,7 @@
 
 | 技能 | 类别 | 适用场景 | 安装 | 示例 |
 | --- | --- | --- | --- | --- |
-| [`web-doc-study`](skills/web-doc-study/SKILL.md) | 学习 | 把官方指南、API 参考或教程整理成可复述、可验证的学习笔记 | `gh skill install jayzoou/agent-skills web-doc-study --agent codex --scope user` | [Datawhale「什么是 RAG」](examples/web-doc-study/rag.md) |
+| [`web-doc-study`](skills/web-doc-study/SKILL.md) | 学习 | 把网页文章、官方指南、API 参考或教程整理成可复述、可验证的学习笔记 | `gh skill install jayzoou/agent-skills web-doc-study --agent codex --scope user` | [Datawhale「什么是 RAG」](examples/web-doc-study/rag.md) |
 
 ## 安装 `web-doc-study`
 
@@ -33,5 +33,11 @@ https://github.com/datawhalechina/all-in-rag/blob/main/docs/chapter1/01_RAG_intr
 ```
 
 用 [RAG 示例](examples/web-doc-study/rag.md)对照输出，并验收只贴摘录和只要求翻译的情况。
+
+仓库 `main` 提供更详细的文章研读流程。想精读博客、报道或论文时，可以这样调用，输出包括论证链、证据能支撑的范围、迁移练习和自测。[文章研读指南](skills/web-doc-study/references/article-review.md)
+
+```text
+$web-doc-study 帮我精读这篇文章 <URL 或正文>。梳理作者的主张和论证，指出最重要的证据能支持什么、哪些条件会改变结论。给我一份学习报告，最后用一个新情境和三道自测题检验理解。
+```
 
 原创内容按 [MIT](LICENSE) 授权。
