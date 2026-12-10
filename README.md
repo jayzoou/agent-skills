@@ -5,6 +5,7 @@
 | 技能 | 类别 | 适用场景 | 安装 | 示例 |
 | --- | --- | --- | --- | --- |
 | [`web-doc-study`](skills/web-doc-study/SKILL.md) | 学习 | 把网页文章、官方指南、API 参考或教程整理成可复述、可验证的学习笔记 | `gh skill install jayzoou/agent-skills web-doc-study --agent codex --scope user` | [Datawhale「什么是 RAG」](examples/web-doc-study/rag.md) |
+| [`web-doc-miner`](skills/web-doc-miner/SKILL.md) | 学习 | 把网页文章、本地文件或主题压缩成结构化学习报告，保存为 Markdown 文件并打开 | `gh skill install jayzoou/agent-skills web-doc-miner --agent codex --scope user` | - |
 
 ## 安装 `web-doc-study`
 
